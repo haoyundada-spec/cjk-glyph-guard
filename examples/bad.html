@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>简体中文页面示例（错误）</title>
+<style>
+  body {
+    /* "Noto Sans SC" 匹配不到本机字体；Hiragino Sans 是日文字体，
+       还排在简体字体前面。加上 <html> 没写 lang，简体字会悄悄
+       用日文字形渲染。 */
+    font-family: "Noto Sans SC", "Hiragino Sans", "PingFang SC", sans-serif;
+  }
+</style>
+</head>
+<body>
+  <h1>直真避过这画复</h1>
+  <p>这一页有三处错误，运行 cjk-glyph-guard check-html 应该全部报出来。</p>
+</body>
+</html>
