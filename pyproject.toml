@@ -1,0 +1,44 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cjk-glyph-guard"
+version = "0.1.0"
+description = "Catch silent Japanese-glyph fallback in Simplified Chinese rendering — before it ships."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [
+    { name = "haoyundada-spec" },
+]
+keywords = ["cjk", "fonts", "i18n", "chinese", "typography", "lint"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Software Development :: Internationalization",
+    "Topic :: Text Processing :: Fonts",
+]
+dependencies = []
+
+[project.optional-dependencies]
+pillow = ["Pillow>=9"]
+
+[project.scripts]
+cjk-glyph-guard = "cjk_glyph_guard.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/haoyundada-spec/cjk-glyph-guard"
+Repository = "https://github.com/haoyundada-spec/cjk-glyph-guard"
+Issues = "https://github.com/haoyundada-spec/cjk-glyph-guard/issues"
+Changelog = "https://github.com/haoyundada-spec/cjk-glyph-guard/blob/main/CHANGELOG.md"
+
+[tool.setuptools.packages.find]
+where = ["src"]
